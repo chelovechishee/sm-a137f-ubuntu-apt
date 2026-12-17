@@ -1,0 +1,12 @@
+Origin: A13
+Label: SM-A137F Ubuntu
+Suite: resolute
+Codename: resolute
+Date: Thu, 17 Dec 2026 20:11:28 +0000
+Architectures: arm64
+Components: main
+Description: the SM-A137F port's own packages for Ubuntu 26.04
+SHA256:
+ aa883b51888ce302ef61ce7ac8bd22ac37d1d67b588690f14a7ac5c4443dd3ac 56310 main/binary-arm64/Packages
+ 799533309e581f81e5ff601ef3a87186b2c9b9b75e7ccfe4a5a79995f408a026 15561 main/binary-arm64/Packages.gz
+ eb54d54105764fbccab9e93e5c0f1c73d95b67c7dc623166836ca44e97615083 14392 main/binary-arm64/Packages.xz

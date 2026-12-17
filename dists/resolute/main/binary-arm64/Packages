@@ -1,0 +1,1075 @@
+Package: a13-archive-keyring
+Version: 1
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 19
+Filename: pool/main/a/a13-archive-keyring/a13-archive-keyring_1_all.deb
+Size: 5152
+MD5sum: 25f7fd8ea89883fee089599256c16b1f
+SHA1: a880c3f67418fbb1490862e6b7b8bd3d47efe8f9
+SHA256: d3084738666e02291c57ff22b7d3980dc99d44c82944af488303c2cc75a942ec
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: apt source and signing key of this phone's packages
+ The repository of the SM-A137F port's own packages and the key they are
+ signed with.
+
+Package: a13-asr
+Version: 1.0.0
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 3744
+Depends: python3, python3-gi, gir1.2-gstreamer-1.0, gstreamer1.0-pipewire, gstreamer1.0-plugins-base
+Breaks: a13-feature-assistant (<< 1.0.0)
+Replaces: a13-feature-assistant (<< 1.0.0)
+Filename: pool/main/a/a13-asr/a13-asr_1.0.0_arm64.deb
+Size: 1019208
+MD5sum: a276e48f7666051ad659268188f1a6cf
+SHA1: c3f0475ed082acd88fdacfc40adbe76ec66b7647
+SHA256: e40de9b53bcecd573806f1dcd60988dbad7cd2149f7233546972559fa3ce6bec
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: speech recognition on the phone, for dictation and the assistant
+ a13-asr (speech models as ggml files, .bin) and the Python
+ package that both the keyboard's dictation (a13-feature-voice) and the
+ assistant (a13-feature-assistant) run on. No speech model comes with it:
+ the person adds one in Settings > Extras > Speech recognition.
+
+Package: a13-desktop
+Version: 1.570.4+a13.3
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 6
+Depends: alsa-base, alsa-utils, anacron, at-spi2-core, bc, ca-certificates, dmz-cursor-theme, feedbackd, fontconfig, fonts-dejavu-core, foomatic-db-compressed-ppds, gdm3, ghostscript, gnome-control-center, gnome-menus, gnome-session-canberra, gnome-settings-daemon, gnome-shell, gnome-shell-ubuntu-extensions, gstreamer1.0-alsa, gstreamer1.0-packagekit, gstreamer1.0-plugins-base-apps, inputattach, iw, language-selector-common, language-selector-gnome, libatk-adaptor, libnotify-bin, libsasl2-modules, nautilus, openprinting-ppds, pipewire-pulse, printer-driver-pnm2ppa, rfkill, software-properties-common, spice-vdagent, ubuntu-drivers-common, ubuntu-release-upgrader-gtk, ubuntu-session, ubuntu-settings, unzip, update-manager, update-notifier, wireplumber, wpasupplicant, xdg-terminal-exec, xdg-user-dirs, xdg-user-dirs-gtk, xkb-data, yelp, zenity, zip
+Recommends: apport-gtk, appstream, apt-config-icons-hidpi, avahi-daemon, baobab, bluez, bluez-cups, cups, cups-bsd, cups-client, cups-filters, dirmngr, fonts-liberation, fonts-noto-color-emoji, fonts-noto-core, fonts-ubuntu, gamemode, gir1.2-gmenu-3.0, gnome-bluetooth-sendto, gnome-calculator, gnome-characters, gnome-clocks, gnome-disk-utility, gnome-font-viewer, gnome-initial-setup, gnome-keyring, gnome-logs, gnome-text-editor, gpg-agent, gsettings-ubuntu-schemas, gst-audio-thumbnailer, gst-video-thumbnailer, gvfs-fuse, ibus, ibus-gtk, ibus-gtk3, ibus-table, im-config, laptop-detect, libglib2.0-bin, libnss-mdns, libpam-fprintd, libpam-gnome-keyring, libpam-sss, libspa-0.2-bluetooth, libwmf-0.2-7-gtk, loupe, nautilus-sendto, network-manager, network-manager-openvpn-gnome, network-manager-pptp-gnome, packagekit, papers, pcmciautils, plymouth-theme-spinner, policykit-desktop-privileges, printer-driver-brlaser, printer-driver-c2esp, printer-driver-foo2zjs, printer-driver-m2300w, printer-driver-min12xxw, printer-driver-ptouch, printer-driver-pxljr, printer-driver-sag-gdi, printer-driver-splix, ptyxis, resources, seahorse, systemd-oomd, ubuntu-docs, ubuntu-insights, ubuntu-report, ubuntu-wallpapers, whoopsie, wsdd, xcursor-themes, xdg-desktop-portal-gnome, xdg-utils, yaru-theme-gnome-shell, yaru-theme-gtk, yaru-theme-icon, yaru-theme-sound
+Filename: pool/main/a/a13-desktop/a13-desktop_1.570.4+a13.3_all.deb
+Size: 2276
+MD5sum: 831d4c6b87a05f587b750521e39f1e34
+SHA1: 19b4c4440f46582c614e379b1fa1fa45b138590e
+SHA256: 09af46c9ec982faccbe7f040db4096fb8fd65e333a070fd1c5270e582b7eaf09
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: the desktop of the Samsung Galaxy A13 (SM-A137F) port
+ Ubuntu's minimal desktop as the release image installs it: the
+ dependencies of ubuntu-desktop-minimal, and its recommends without the
+ packages of the optional features, so that removing a feature in
+ Settings frees their space (with ubuntu-desktop-minimal installed, apt
+ would keep them, recommended by it).
+
+Package: a13-feature-accessibility
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 13
+Depends: orca, speech-dispatcher, speech-dispatcher-espeak-ng, brltty
+Filename: pool/main/a/a13-feature-accessibility/a13-feature-accessibility_1.0.0_all.deb
+Size: 4496
+MD5sum: d8e2f8ba1c51bc15c4259fb2ff58a715
+SHA1: e70690cb578d3b490f790714cc39bd6827f4ca3e
+SHA256: a57d77105569fb1fb549b94302e144b9fb2d11c3214bf3bfedf845d77b97fafd
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Screen reader and braille (optional feature)
+ Orca reads the screen aloud (Speech Dispatcher with the eSpeak NG voice);
+ BRLTTY shows it on a braille display.
+ Turn the screen reader on in Settings, Accessibility.
+X-A13-Background: no
+X-A13-Disk: 92
+X-A13-Download: 20
+X-A13-Feature: accessibility
+X-A13-Ram: 120
+X-A13-Sizes: estimate
+
+Package: a13-feature-android
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 94
+Depends: a13-source-waydroid, waydroid
+Filename: pool/main/a/a13-feature-android/a13-feature-android_1.0.0_all.deb
+Size: 22876
+MD5sum: 3e50349dde157d023350d62d024136c1
+SHA1: 2c2b1511ab880e686033c2cd7f0db293e580ddb7
+SHA256: 7bec55cb360015c2e5b06b28be5319e7762f168beaee3ecd1003883d15ce1e50
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Android apps (optional feature)
+ Waydroid from Waydroid's own repository (repo.waydro.id), and this
+ phone's pieces for it: the binder devices, the photos shared with
+ Android, the call audio route and Android ready in the background.
+ The Android system (LineageOS 20, about 1 GB) is downloaded by Waydroid
+ itself at its first start.
+X-A13-Background: yes
+X-A13-Disk: 40
+X-A13-Download: 15
+X-A13-Extra-Download: 1060
+X-A13-Feature: android
+X-A13-Ram: 900
+X-A13-Sizes: estimate
+X-A13-Source: a13-source-waydroid
+
+Package: a13-feature-assistant
+Version: 1.0.0
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 18306
+Depends: a13-asr (= 1.0.0), python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
+Filename: pool/main/a/a13-feature-assistant/a13-feature-assistant_1.0.0_arm64.deb
+Size: 7508676
+MD5sum: 15c60adb5ca5e602127c2a05df764085
+SHA1: de2fb3dfcb9e4e683ada5dccf9d6e190f27b2cdb
+SHA256: 51a62a946d6c87df34d8111fe94db8fae1c610feb138cf2567b2cac58ab59d46
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Assistant (optional feature)
+ Ask the phone by voice or text. No language model comes with it: add a
+ GGUF model of your own in Settings › Assistant, or use an online
+ service there (only text leaves the phone).
+X-A13-Background: no
+X-A13-Disk: 20
+X-A13-Download: 4
+X-A13-Feature: assistant
+X-A13-Ram: 1600
+X-A13-Sizes: estimate
+
+Package: a13-feature-cjk
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 13
+Depends: fonts-noto-cjk
+Filename: pool/main/a/a13-feature-cjk/a13-feature-cjk_1.0.0_all.deb
+Size: 4464
+MD5sum: 51cea49fff4e7655acc833b4faa5823a
+SHA1: 374e9765cbb142fc5914efacb86f8d1dc4ab0989
+SHA256: b5d7a7979d548245031afee5651f3e1cfae53fc5584bbe8e567fbc433155313b
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Chinese, Japanese and Korean fonts (optional feature)
+ Noto Sans and Serif CJK: Chinese, Japanese and Korean text in web pages,
+ messages and documents, in clear type. Without them these characters
+ show in a plainer fallback font.
+X-A13-Background: no
+X-A13-Disk: 89
+X-A13-Download: 61
+X-A13-Feature: cjk
+X-A13-Ram: 0
+X-A13-Sizes: estimate
+
+Package: a13-feature-face
+Version: 1.0.0
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 264
+Depends: python3, python3-gi, gir1.2-gstreamer-1.0, gstreamer1.0-libcamera, libopencv-calib3d410, libopencv-imgproc410, libopencv-core410, libstdc++6, libgcc-s1, libc6, libopencv-objdetect410, libopencv-video410
+Filename: pool/main/a/a13-feature-face/a13-feature-face_1.0.0_arm64.deb
+Size: 73108
+MD5sum: 346ffb4fb55bcb3a1d25d3b201b3bf6d
+SHA1: 96cf01731d669f4f8b77f69cf3d89bc1b88b13b5
+SHA256: 4da96805670217e7e0e8a5d01d262543096f968c55a6a8808a80dd85a836ec7d
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Face unlock (optional feature)
+ Unlock with your face after the PIN, with a liveness check. Your face
+ stays on the phone. Face unlock needs two model files that you add in
+ Settings (Face and Unlock): a face detection model and a face
+ recognition model (ONNX, for OpenCV).
+X-A13-Background: no
+X-A13-Disk: 24
+X-A13-Download: 15
+X-A13-Feature: face
+X-A13-Ram: 150
+X-A13-Sizes: estimate
+
+Package: a13-feature-face
+Version: 1.0.1
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 221
+Depends: python3, python3-gi, gir1.2-gstreamer-1.0, gstreamer1.0-libcamera, libopencv-calib3d410, libopencv-imgproc410, libopencv-core410, libstdc++6, libgcc-s1, libc6, libopencv-objdetect410, libopencv-video410
+Filename: pool/main/a/a13-feature-face/a13-feature-face_1.0.1_arm64.deb
+Size: 60808
+MD5sum: e3c090ef737383adb50df2affe3e23eb
+SHA1: ad95757808fdbad4d1d792dd62b8007e2db9a73a
+SHA256: 75b777d41cb5d7594bd0716c7c639c3ae9002826ad4cd8be61a2ccd46be825fa
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Face unlock (optional feature)
+ Unlock with your face after the PIN, with a liveness check. Your face
+ stays on the phone. Face unlock needs two model files that you add in
+ Settings (Face and Unlock): a face detection model and a face
+ recognition model (ONNX, for OpenCV).
+X-A13-Background: no
+X-A13-Disk: 24
+X-A13-Download: 15
+X-A13-Feature: face
+X-A13-Ram: 150
+X-A13-Sizes: estimate
+
+Package: a13-feature-maps
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 17
+Depends: gnome-maps (>= 49.3-1+a13.1)
+Filename: pool/main/a/a13-feature-maps/a13-feature-maps_1.0.0_all.deb
+Size: 5036
+MD5sum: 3b698312066f5a9986651cc05d12943b
+SHA1: 1b72bdda4b28d68dab8e417fa8754353daf56b45
+SHA256: 4f6ce59517313c8c7e90ea0ad480c7802b78c1bd1448042ab66f560e4d172803
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Maps (optional feature)
+ GNOME Maps made for the phone's narrow screen (portrait route panel,
+ wrapping toasts, a clear wait for the first GPS fix).
+X-A13-Background: no
+X-A13-Disk: 20
+X-A13-Download: 5
+X-A13-Feature: maps
+X-A13-Ram: 250
+X-A13-Sizes: estimate
+
+Package: a13-feature-media
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 13
+Depends: gnome-music, showtime
+Filename: pool/main/a/a13-feature-media/a13-feature-media_1.0.0_all.deb
+Size: 4400
+MD5sum: fcf84b4e90ebd1b0c9a1f941d9d554f7
+SHA1: af0c431ec7fd221d6e517a6bb493efddbebbd8ed
+SHA256: 87dafc4d57d97aefccb1256614bf79ae38eb4c1e284234ffb7c06bcb9d58c556
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Music and video (optional feature)
+ A video player and a music player for the files on the phone.
+X-A13-Background: no
+X-A13-Disk: 10
+X-A13-Download: 3
+X-A13-Feature: media
+X-A13-Ram: 200
+X-A13-Sizes: estimate
+
+Package: a13-feature-office
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 19
+Depends: libreoffice-writer, libreoffice-calc, libreoffice-impress, libreoffice-gnome, libreoffice-style-yaru
+Suggests: libreoffice-l10n-ru, libreoffice-help-ru, hunspell-ru
+Filename: pool/main/a/a13-feature-office/a13-feature-office_1.0.0_all.deb
+Size: 5428
+MD5sum: b830d0da3d5b20bafc32f1d9ed8a6334
+SHA1: ae8c5cfe6aba083c1c1c00250e0d4c8a75719edb
+SHA256: 0c362e22d50d5c44dec2d0535b3293675adfef43dd1b5f5e8b89ee9cd2157f4a
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Office (optional feature)
+ Documents, spreadsheets and presentations: LibreOffice Writer, Calc and
+ Impress. Russian menus come with the Russian language feature when both
+ are installed (libreoffice-l10n-ru).
+X-A13-Background: no
+X-A13-Disk: 350
+X-A13-Download: 120
+X-A13-Feature: office
+X-A13-Ram: 400
+X-A13-Sizes: estimate
+
+Package: a13-feature-recorder
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 13
+Depends: gnome-sound-recorder
+Filename: pool/main/a/a13-feature-recorder/a13-feature-recorder_1.0.0_all.deb
+Size: 4408
+MD5sum: decf3cd9903653b05191f35d437cedb3
+SHA1: 7dae4670cf74653d97e765de11d01d6b606d3a04
+SHA256: 7d9571a0e9f48dfd8862c438ed18912d0dac98b9e6bee5b37b1a40c9fa6ca377
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Voice recorder (optional feature)
+ GNOME Sound Recorder: record with the phone's microphone and play it
+ back.
+X-A13-Background: no
+X-A13-Disk: 3
+X-A13-Download: 1
+X-A13-Feature: recorder
+X-A13-Ram: 100
+X-A13-Sizes: estimate
+
+Package: a13-feature-voice
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 22
+Depends: a13-asr (= 1.0.0)
+Filename: pool/main/a/a13-feature-voice/a13-feature-voice_1.0.0_all.deb
+Size: 5580
+MD5sum: a811f8a532d175ca0a63e093e9baea11
+SHA1: 3cc269d693c96df57f3c09b471dac32799803c52
+SHA256: 87d3f69de1806eaf336d032f6cd7902a12295c834f15f72b814a63dc22ce17b0
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Voice input (optional feature)
+ Dictation on the keyboard's microphone key, and speech for the
+ assistant: speech recognition on the phone with an AI model you add.
+ Add the speech model file (a ggml file, .bin) in Settings >
+ Extras > Speech recognition; until then the microphone keys say so.
+X-A13-Background: no
+X-A13-Disk: 5
+X-A13-Download: 2
+X-A13-Feature: voice
+X-A13-Ram: 500
+X-A13-Sizes: estimate
+
+Package: a13-feature-weather
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 13
+Depends: gnome-weather
+Filename: pool/main/a/a13-feature-weather/a13-feature-weather_1.0.0_all.deb
+Size: 4400
+MD5sum: 747216ef265be8ec4c9879e028a9b503
+SHA1: 5f0701076f52293201dc1a384cf3d5a97f6e6bee
+SHA256: 38cf222bdaa9de7d2b20f6f5a09a860956559b64fe0363a2c49c4781fbfc732f
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Weather (optional feature)
+ GNOME Weather: the forecast for your places, also shown in the date menu
+ of the top bar.
+X-A13-Background: no
+X-A13-Disk: 6
+X-A13-Download: 2
+X-A13-Feature: weather
+X-A13-Ram: 120
+X-A13-Sizes: estimate
+
+Package: a13-kernel
+Version: 7.3.0+1.0.0
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 11007
+Depends: python3
+Filename: pool/main/a/a13-kernel/a13-kernel_7.3.0+1.0.0_arm64.deb
+Size: 11166360
+MD5sum: 70556023b95635b2dd46ebf542107383
+SHA1: 9c9394475b28bce279c199d038c0fd183f843c72
+SHA256: f5dbdf9ef9380067065dcbe7d64795078c9fb428707b87c0aca4a1d30d849986
+Section: kernel
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Linux kernel and boot image of the Samsung Galaxy A13 (SM-A137F)
+ Linux 7.3.0 with the SM-A137F patches and the initramfs that starts
+ Ubuntu from userdata. Installing it builds the boot image on the phone,
+ with LK's device tree of the phone's own stock firmware (kept in
+ /var/lib/a13-kernel/stock, never in this package), writes it to BOOT and
+ reads it back; the image BOOT held stays in /var/lib/a13-kernel for
+ "a13-boot-image rollback", and the last image that booted goes to
+ RECOVERY (Volume Up + Power with the USB cable in starts it). BOOT is
+ written only with that way back in place: until the running kernel has
+ come up (two minutes into a boot) the new one waits, and is written then.
+ The new kernel starts with the next restart.
+
+Package: a13-lang-ru
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 13
+Depends: language-pack-ru, language-pack-gnome-ru, hunspell-ru, hyphen-ru
+Recommends: a13-words-ru
+Suggests: libreoffice-l10n-ru
+Filename: pool/main/a/a13-lang-ru/a13-lang-ru_1.0.0_all.deb
+Size: 4492
+MD5sum: 581954eef632cddb8639ae282b4eff83
+SHA1: fd82eb7d93e6d2dfb5c0c3002bb46d14ab54b407
+SHA256: e6e9d87a1221b856651209bf3a47e0c62f9298798c2e50ed2e7e798bce81dffe
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Russian language (optional feature)
+ The phone in Russian: Ubuntu's and GNOME's translations, this phone's own
+ texts, the spelling dictionary and the keyboard's word suggestions
+ (a13-words-ru).
+X-A13-Background: no
+X-A13-Disk: 60
+X-A13-Download: 15
+X-A13-Feature: lang-ru
+X-A13-Ram: 0
+X-A13-Sizes: estimate
+
+Package: a13-source-waydroid
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 22
+Filename: pool/main/a/a13-source-waydroid/a13-source-waydroid_1.0.0_all.deb
+Size: 6908
+MD5sum: cfe6b98fd1cef649a6edd38fa04396c5
+SHA1: 010ef312cc17c60e9b34ee5c906e845e0f1ce097
+SHA256: e71ee50ec931cdbc709d7872906b5f712d8f5dfe0ce864592747df3555317e2f
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Waydroid's apt repository
+ Adds Waydroid's official repository (repo.waydro.id) and its signing
+ key, pinned so that only Waydroid and its own libraries come from there.
+
+Package: a13-support
+Version: 1.0.0
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 29422
+Depends: a13-archive-keyring, init-system-helpers, python3, systemd, udev
+Recommends: a13-kernel
+Filename: pool/main/a/a13-support/a13-support_1.0.0_arm64.deb
+Size: 5897392
+MD5sum: 2cb33dc0a143196c3cf68cd321b9d573
+SHA1: 940b5e74deaa976162f2bb4074f28ab614f8058c
+SHA256: 060ddf8323ebedd25d014270f59e9599971fc97a5d651b6ab240a1bc597c10fa
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Ubuntu on the Samsung Galaxy A13 (SM-A137F)
+ The phone's own files of the release image: services for the modem,
+ calls and SMS, Wi-Fi, Bluetooth, the vendor partition, sleep and the
+ sensors; udev rules, sound devices and settings; the phone shell
+ (a13-phone@a13); the first run; GNOME's defaults; the programs of
+ tools/. Units and system configuration are under /usr; under /etc only
+ the person's settings, conffiles: a change of the person's own stays.
+
+Package: a13-support
+Version: 1.0.1
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 29436
+Depends: a13-archive-keyring, init-system-helpers, python3, systemd, udev
+Recommends: a13-kernel
+Filename: pool/main/a/a13-support/a13-support_1.0.1_arm64.deb
+Size: 5901976
+MD5sum: 8555ce6c131dc92a0d48944a8029a8f6
+SHA1: f5c861905c4b7f259c5fb8856883e3b12f21864a
+SHA256: 598c7b5221badb73c4b11943cb35ae1475c4ad0ae936b360fa72e88febe83e0b
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: Ubuntu on the Samsung Galaxy A13 (SM-A137F)
+ The phone's own files of the release image: services for the modem,
+ calls and SMS, Wi-Fi, Bluetooth, the vendor partition, sleep and the
+ sensors; udev rules, sound devices and settings; the phone shell
+ (a13-phone@a13); the first run; GNOME's defaults; the programs of
+ tools/. Units and system configuration are under /usr; under /etc only
+ the person's settings, conffiles: a change of the person's own stays.
+
+Package: a13-words-ru
+Version: 1.0.0
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 24612
+Depends: libc6, libsystemd0
+Filename: pool/main/a/a13-words-ru/a13-words-ru_1.0.0_arm64.deb
+Size: 10380132
+MD5sum: b6ea44b5272af2134dddf444ac775c2e
+SHA1: a354439dbf4090e48b29147bcb7143300bbf9c8b
+SHA256: c8a992298605a5321653b7a6b9c0f0a91bed24a73da7f5cb2f7817d58723e4e5
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-a137f-ubuntu
+Description: the keyboard's word suggestions, Russian and English
+ Word suggestions, next-word prediction and typo correction for the
+ on-screen keyboard (a13-words, started by D-Bus on the keyboard's first
+ call), with its word list: 200 000 Russian and 30 000 English words. The
+ word list is CC BY-SA 4.0, see /usr/share/doc/a13-words-ru.
+
+Package: chatty
+Version: 0.8.9-2+a13.5
+Architecture: arm64
+Maintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>
+Installed-Size: 2640
+Depends: dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.5.0), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libcamel-1.2-64t64 (>= 3.19.92), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libedataserver-1.2-27t64 (>= 3.17), libgcc-s1 (>= 3.3.1), libgcrypt20 (>= 1.12.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgnome-desktop-4-2t64 (>= 43), libgstreamer1.0-0 (>= 1.0.0), libgtk-4-1 (>= 4.10), libgtksourceview-5-0 (>= 5.4.0), libjson-glib-1.0-0 (>= 1.5.2), libmm-glib0 (>= 1.12.0), libolm3 (>= 3.2.1), libpango-1.0-0 (>= 1.14.0), libphonenumber8t64-protobuf32, libsecret-1-0 (>= 0.19.1), libsoup-3.0-0 (>= 3.0.3), libspelling-1-2 (>= 0.2.0), libsqlite3-0 (>= 3.7.15), libstdc++6 (>= 13.1)
+Recommends: libgdk-pixbuf2.0-bin, mmsd-tng
+Suggests: gnome-calls
+Filename: pool/main/c/chatty/chatty_0.8.9-2+a13.5_arm64.deb
+Size: 600080
+MD5sum: c5baccecfbb8bb2a3719ea5a9b0acfa3
+SHA1: 252b617dc5fbb7a8160eba7b88a67083db4b1c07
+SHA256: 9a84650ac77ca76cf53b37d6f28d2593284901f4d1a6fa36e9dedd3c71ec384f
+Section: net
+Priority: optional
+Homepage: https://gitlab.gnome.org/World/Chatty
+Description: Messaging application for mobile and desktop
+ Chatty is a simple to use to messaging app for 1:1 communication and small
+ groups supporting SMS, MMS and Matrix.
+ .
+ It works on desktops but also adjusts to small screen sizes like smart phones
+ and other mobile devices.
+
+Package: gir1.2-mutter-18
+Source: mutter
+Version: 50.1-0ubuntu2.6+a13.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 549
+Depends: libmutter-18-0 (= 50.1-0ubuntu2.6+a13.4), gir1.2-atk-1.0, gir1.2-gdesktopenums-3.0 (>= 50~alpha), gir1.2-gio-2.0, gir1.2-gl-1.0, gir1.2-gobject-2.0, gir1.2-graphene-1.0, gir1.2-pango-1.0, gir1.2-xfixes-4.0, gir1.2-xlib-2.0
+Filename: pool/main/g/gir1.2-mutter-18/gir1.2-mutter-18_50.1-0ubuntu2.6+a13.4_arm64.deb
+Size: 158370
+MD5sum: 6526a8de2b8ea2057f860d13a9afa89f
+SHA1: f3782de49d49f37f190a6ab7d13d6f3de51f07ee
+SHA256: 6cffb3991eef1338cf54981c52d5f00f43287e909e07c3d29e9f5c84e18271b9
+Section: introspection
+Priority: optional
+Multi-Arch: same
+Homepage: https://mutter.gnome.org/
+Description: GObject introspection data for Mutter
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the GObject introspection data which may be
+ used to generate dynamic bindings.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: gnome-calls
+Version: 49.1.1-1ubuntu1+a13.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 2069
+Depends: gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, modemmanager, dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.5), libc6 (>= 2.42), libcallaudio-0-1 (>= 0.1.9), libebook-contacts-1.2-4t64 (>= 3.16.2), libfeedback-0.0-0 (>= 0.4.0), libfolks26 (>= 0.11.1), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.80.0), libgom-1.0-0t64 (>= 0.3.2), libgstreamer1.0-0 (>= 1.20.0), libgtk-4-1 (>= 4.12), libmm-glib0 (>= 1.12.6), libpeas-2-0 (>= 1.99.0), libsecret-1-0 (>= 0.7), libsofia-sip-ua-glib3t64 (>= 1.12.10), libsofia-sip-ua0t64 (>= 1.12.10)
+Recommends: callaudiod, gnome-contacts
+Filename: pool/main/g/gnome-calls/gnome-calls_49.1.1-1ubuntu1+a13.6_arm64.deb
+Size: 390380
+MD5sum: ba80a4909c4ad0ef6a5a742e3baa6141
+SHA1: 17e6319506e82656bb4838ca956feace7afcf11f
+SHA256: 31eca16ed4b007e21ff15533bab9230b7f4afefcdf46587697d34e37a8d764a9
+Section: comm
+Priority: optional
+Homepage: https://gitlab.gnome.org/GNOME/calls
+Description: Make and receive PSTN phone calls
+ A GTK+ user interface for PSTN phone calls using ModemManager.
+ .
+ Besides phone calls it also handles USSD.
+ .
+ It works on desktops but also adjusts to small screen sizes like smart phones
+ and other mobile devices.
+Original-Maintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>
+
+Package: gnome-clocks
+Version: 50.0-1+a13.6
+Architecture: arm64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 4058
+Depends: geoclue-2.0, dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.8), libc6 (>= 2.38), libgeoclue-2-0 (>= 2.4.0), libgeocode-glib-2-0 (>= 0.99.1), libglib2.0-0t64 (>= 2.76.0), libgnome-desktop-4-2t64 (>= 44~beta), libgtk-4-1 (>= 4.15.3), libgweather-4-0t64 (>= 3.91.0), libicu78 (>= 78.1-1~)
+Filename: pool/main/g/gnome-clocks/gnome-clocks_50.0-1+a13.6_arm64.deb
+Size: 1971528
+MD5sum: 8c67432304ec6965c847a544a98fd59a
+SHA1: 0843a5ab9e49f4334d58310c1e9a45e126b1d42b
+SHA256: cb2926938430f256f74d4dabc4eb45d96d1b56e56deacb3f4039ea42b6ed1483
+Section: gnome
+Priority: optional
+Homepage: https://apps.gnome.org/Clocks/
+Description: Simple GNOME app with stopwatch, timer, and world clock support
+ GNOME Clocks is a simple application to show the time and date in multiple
+ locations and set alarms or timers. A stopwatch is also included.
+
+Package: gnome-control-center
+Version: 1:50.3-0ubuntu0.3+a13.9
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 4868
+Depends: accountsservice (>= 23.11.69), colord, desktop-file-utils, gnome-control-center-data (<< 1:51~), gnome-control-center-data (>= 1:50.3-0ubuntu0.3+a13.9), gnome-desktop3-data, gnome-online-accounts (>= 3.51.0), gnome-settings-daemon (>= 48~rc), gsettings-desktop-schemas (>= 50~alpha), heif-gdk-pixbuf, heif-thumbnailer, language-selector-gnome (>= 0.179~), libjxl-gdk-pixbuf, mutter-common (>= 47), tecla (>= 47), upower, webp-pixbuf-loader, whoopsie-preferences, libaccountsservice0 (>= 23.13.9), libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcolord-gtk4-1t64 (>= 0.1.24), libcolord2 (>= 1.4.3), libcups2t64 (>= 1.7.0), libdrm2 (>= 2.4.3), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgcr-4-4 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0t64 (>= 2.83.0), libgnome-bg-4-2t64 (>= 3.27.90), libgnome-bluetooth-ui-3.0-13 (>= 42~beta), libgnome-desktop-4-2t64 (>= 3.33.4), libgnutls30t64 (>= 3.7.0), libgoa-1.0-0b (>= 3.51.0), libgoa-backend-1.0-2 (>= 3.51.0), libgraphene-1.0-0 (>= 1.5.4), libgsound0t64 (>= 1.0.1), libgtk-4-1 (>= 4.21), libgtop-2.0-11 (>= 2.22.3), libgudev-1.0-0 (>= 146), libibus-1.0-5 (>= 1.5.2), libinsights0 (>= 0.8.1), libjson-glib-1.0-0 (>= 1.5.2), libkrb5-3 (>= 1.8+dfsg), libmalcontent-0-0 (>= 0.14~alpha), libmm-glib0 (>= 1.16.6), libnm0 (>= 1.52.0), libnma-gtk4-0 (>= 1.10.2), libpango-1.0-0 (>= 1.37.2), libpolkit-gobject-1-0 (>= 0.99), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libpwquality1 (>= 1.1.0), libsecret-1-0 (>= 0.7), libsmbclient0 (>= 2:4.0.3+dfsg1), libsoup-3.0-0 (>= 3.0.3), libudisks2-0 (>= 2.0.0), libupower-glib3 (>= 1.90.6), libwacom9 (>= 2.0.0), libwayland-client0 (>= 1.20.0), libwhoopsie-preferences0 (>= 0.9), libx11-6, libxml2-16 (>= 2.14.1)
+Recommends: cracklib-runtime, cups-pk-helper, fwupd, gnome-bluetooth-sendto, gnome-control-center-faces, gnome-remote-desktop (>= 47), gnome-user-docs, ibus, iso-codes, libcanberra-pulse, libspa-0.2-bluetooth | pulseaudio-module-bluetooth, mobile-broadband-provider-info, nm-connection-editor | network-manager-gnome (<< 1.36.0-3~), polkitd, power-profiles-daemon, rygel | rygel-tracker, system-config-printer-common
+Suggests: gnome-software | gnome-packagekit, gnome-user-share, gstreamer1.0-plugins-good (>= 1.18.0), malcontent-gui, realmd
+Breaks: gnome-remote-desktop (<< 42), gnome-shell (<< 49)
+Filename: pool/main/g/gnome-control-center/gnome-control-center_50.3-0ubuntu0.3+a13.9_arm64.deb
+Size: 1794438
+MD5sum: 072aa3d58e4923a6fc5a3b874b32c0d3
+SHA1: f48a07de3c8d5c3b426d9c2611233ff2da8b1f1f
+SHA256: 4121b1a5c3766f18dd4bd7919cec96a76af03e02692844fa2c14a02b28e4fe51
+Section: gnome
+Priority: optional
+Description: utilities to configure the GNOME desktop
+ This package contains configuration applets for the GNOME desktop,
+ allowing to set accessibility configuration, desktop fonts, keyboard
+ and mouse properties, sound setup, desktop theme and background, user
+ interface properties, screen resolution, and other GNOME parameters.
+ .
+ It also contains a front end to these applets, which can also be
+ accessed with the GNOME panel or the Nautilus file manager.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: gnome-control-center-data
+Source: gnome-control-center
+Version: 1:50.3-0ubuntu0.3+a13.9
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 18135
+Depends: dconf-gsettings-backend | gsettings-backend
+Filename: pool/main/g/gnome-control-center-data/gnome-control-center-data_50.3-0ubuntu0.3+a13.9_all.deb
+Size: 2991194
+MD5sum: e279a3831d270b103890accf0c11593a
+SHA1: 29992e506f32d3753ec5ec33002b8003956337b4
+SHA256: 428fed5ac20d31d31bbee9c738936e04e1bf1fcbb5fb5e4103b4c4cd059abbfe
+Section: gnome
+Priority: optional
+Multi-Arch: foreign
+Description: configuration applets for GNOME - data files
+ This package contains data files (icons, pixmaps, locales files) needed by
+ the configuration applets in the gnome-control-center package.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: gnome-maps
+Version: 49.3-1+a13.3
+Architecture: arm64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 6095
+Depends: geoclue-2.0 (>= 2.0), gir1.2-adw-1 (>= 1.8~alpha), gir1.2-gdkpixbuf-2.0, gir1.2-geoclue-2.0, gir1.2-geocodeglib-2.0, gir1.2-glib-2.0 (>= 1.41), gir1.2-gtk-4.0, gir1.2-gweather-4.0 (>= 4.1), gir1.2-pango-1.0, gir1.2-rest-1.0, gir1.2-secret-1, gir1.2-shumate-1.0 (>= 1.5~alpha), gir1.2-soup-3.0, gir1.2-xdp-1.0, gjs (>= 1.66.0), libglib2.0-bin (>= 2.66.0), gir1.2-gobject-2.0, dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-4-1 (>= 4.0.0), libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), librsvg2-2 (>= 2.52.5), libshumate-1.0-1 (>= 1.5~alpha), libxml2-16 (>= 2.14.1)
+Filename: pool/main/g/gnome-maps/gnome-maps_49.3-1+a13.3_arm64.deb
+Size: 1359070
+MD5sum: 16cfda23ab9de9bc7c28f997cd9c8c73
+SHA1: a50fe6a3e7fc61e30a4513be4dda1402d559e14a
+SHA256: 90c3da439b9dcda2f455d7d1d6aad6b3cd81fde30c9ab006d6f8f48a0493df0f
+Section: gnome
+Priority: optional
+Homepage: https://apps.gnome.org/Maps/
+Description: map application for GNOME
+ Maps is a map application for GNOME that allows you to view maps in different
+ zoom levels, search for places, etc.
+
+Package: gnome-snapshot
+Version: 50.0-0ubuntu1+a13.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 4341
+Depends: gstreamer1.0-gl, gstreamer1.0-gtk4 (>= 0.14), gstreamer1.0-libcamera, gstreamer1.0-pipewire, gstreamer1.0-plugins-extra, pipewire, xdg-desktop-portal-gnome | xdg-desktop-portal-backend, dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.75), libglycin-2-0 (>= 2.0~beta), libglycin-gtk4-2-0 (>= 2.0~beta), libgraphene-1.0-0 (>= 1.5.4), libgstreamer-plugins-base1.0-0 (>= 1.20.0), libgstreamer1.0-0 (>= 1.20.0), libgtk-4-1 (>= 4.18), libpango-1.0-0 (>= 1.14.0)
+Recommends: libcamera-ipa, libspa-0.2-libcamera
+Provides: snapshot (= 50.0-0ubuntu1+a13.4)
+Filename: pool/main/g/gnome-snapshot/gnome-snapshot_50.0-0ubuntu1+a13.4_arm64.deb
+Size: 1439630
+MD5sum: 667e1470f60d2841571951bba0bdbd6b
+SHA1: 83cf43109f95c69d266ae0a137fa1048d4bd6d58
+SHA256: dc11fc2e153bd4f8ddbac0a1104bbfd0af639c20abe4cb91a7e7e05468ec3a9f
+Section: gnome
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://gitlab.gnome.org/GNOME/snapshot
+Description: Take pictures and videos from your webcam
+ snapshot is an app that allows you to take pictures and videos
+ with your system's camera. It became GNOME's default webcam app
+ in GNOME 45. Furthermore, it allows for scanning and decoding of QR
+ codes.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: gstreamer1.0-libcamera
+Source: libcamera
+Version: 0.7.0-1ubuntu2+a13.8
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 259
+Depends: libc6 (>= 2.32), libcamera0.7 (>= 0.7.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.22.0), libgstreamer1.0-0 (>= 1.18.0), libstdc++6 (>= 13.1)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/g/gstreamer1.0-libcamera/gstreamer1.0-libcamera_0.7.0-1ubuntu2+a13.8_arm64.deb
+Size: 66534
+MD5sum: cdf0b5551264c42b549974bcd48dafd5
+SHA1: 04796e77f4f69a23ae869810e730d4f1e4a1d979
+SHA256: 1d72d6fe5a858e4b3dcc9fbb55cb37df8c5331ccf352b68f62a1318b9a62ce28
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library (GStreamer plugin)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera GStreamer plugin.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera-ipa
+Source: libcamera
+Version: 0.7.0-1ubuntu2+a13.8
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 6167
+Depends: libc6 (>= 2.38), libcamera0.7 (>= 0.7.0), libgcc-s1 (>= 4.2), libpisp1 (>= 1.3.0), libstdc++6 (>= 14)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/libc/libcamera-ipa/libcamera-ipa_0.7.0-1ubuntu2+a13.8_arm64.deb
+Size: 791078
+MD5sum: afe557f1685cffc049bc2ad8876cf305
+SHA1: 7b432a996cfb65c081b23ad6935d0b38bd6b446b
+SHA256: f213d251c31db752d0c84642615eb6e5ea55d40552f27058259115bb0a885ee5
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library (IPA modules)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera IPA (Image Processing Algorithms) modules.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera-tools
+Source: libcamera
+Version: 0.7.0-1ubuntu2+a13.8
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 389
+Depends: libc6 (>= 2.38), libcamera0.7 (>= 0.7.0), libdrm2 (>= 2.4.62), libevent-2.1-7t64 (>= 2.1.8-stable), libevent-pthreads-2.1-7t64 (>= 2.1.8-stable), libgcc-s1 (>= 3.3.1), libjpeg8 (>= 8c), libsdl2-2.0-0 (>= 2.0.16), libstdc++6 (>= 14), libtiff6 (>= 4.5.0~rc1), libyaml-0-2, libcamera-v4l2 (= 0.7.0-1ubuntu2+a13.8)
+Filename: pool/main/libc/libcamera-tools/libcamera-tools_0.7.0-1ubuntu2+a13.8_arm64.deb
+Size: 116128
+MD5sum: 007083f48e73c838a8992e23cf2788b4
+SHA1: 7a570d824b520872bd8140a53342302c9fe1b870
+SHA256: 9dfd082e35e634b669a890d5a0210f865ed8fe0b698e9954af1ae31c5d323b4d
+Section: video
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://libcamera.org/
+Description: complex camera support library (tools)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package provides cam and qcam, libcamera "Swiss army knife" tools.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera-v4l2
+Source: libcamera
+Version: 0.7.0-1ubuntu2+a13.8
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 195
+Depends: libc6 (>= 2.34), libcamera0.7 (>= 0.7.0), libgcc-s1 (>= 4.2), libstdc++6 (>= 13.1)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/libc/libcamera-v4l2/libcamera-v4l2_0.7.0-1ubuntu2+a13.8_arm64.deb
+Size: 48410
+MD5sum: 37fddcb4353b44c467b6803922137793
+SHA1: 3bdeff368ad1320cc99804e85c8a67d1d7fc7278
+SHA256: b624954f65ff2d1fb2dade1e5b636e6788c93c99b74f831dac8b0c2555886d37
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library (V4L2 module)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera V4L2 module.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera0.7
+Source: libcamera
+Version: 0.7.0-1ubuntu2+a13.8
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 2507
+Depends: libc6 (>= 2.38), libdw1t64 (>= 0.158), libegl1, libgcc-s1 (>= 3.3.1), libgles2, libgnutls30t64 (>= 3.7.3), liblttng-ust1t64 (>= 2.13.0), libpisp1 (>= 1.3.0), libstdc++6 (>= 14), libudev1 (>= 183), libyaml-0-2, libyuv0 (>= 0.0.1922)
+Recommends: libcamera-ipa (= 0.7.0-1ubuntu2+a13.8)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/libc/libcamera0.7/libcamera0.7_0.7.0-1ubuntu2+a13.8_arm64.deb
+Size: 774434
+MD5sum: 0a6bf2f61b7fbbab1d1672ec410f640d
+SHA1: 9e8f83d519138befca04bfb0a1fe473aec982678
+SHA256: 88365474e43ef856e3eef8a985d7c081e7ff79ce4ddc779322a8b2535a0145ac
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libmutter-18-0
+Source: mutter
+Version: 50.1-0ubuntu2.6+a13.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 4678
+Depends: adwaita-icon-theme, gsettings-desktop-schemas (>= 40~alpha), mutter-common (>= 50~beta), mutter-common-bin (>= 49.0), libatk1.0-0t64 (>= 2.2.0), libc6 (>= 2.43), libcairo2 (>= 1.6.0), libcanberra0 (>= 0.2), libcolord2 (>= 1.4.5), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.119), libegl1, libeis1 (>= 1.5.0), libfribidi0 (>= 0.19.2), libgbm1 (>= 21.3.0~rc1), libgl1, libglib2.0-0t64 (>= 2.83.0), libglycin-2-0 (>= 2.0~beta.2), libgnome-desktop-4-2t64 (>= 3.17.92), libgraphene-1.0-0 (>= 1.10.0), libgudev-1.0-0 (>= 238), libharfbuzz0b (>= 0.6.0), libinput10 (>= 1.30.0), libjson-glib-1.0-0 (>= 1.5.2), liblcms2-2 (>= 2.6), libpango-1.0-0 (>= 1.45.5), libpangocairo-1.0-0 (>= 1.18.0), libpipewire-0.3-0t64 (>= 1.6.1), libpixman-1-0 (>= 0.11.2), libsoup-3.0-0 (>= 3.0.3), libstartup-notification0 (>= 0.11), libsystemd0 (>= 226), libudev1 (>= 183), libwacom9 (>= 2.0.0), libwayland-server0 (>= 1.24.0), libx11-6 (>= 2:1.7.0), libx11-xcb1, libxau6 (>= 1:1.0.11), libxcb-res0 (>= 1.10), libxcb1, libxcomposite1 (>= 1:0.4.6), libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3 (>= 1:6.0.0), libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxkbcommon0 (>= 1.0.0), libxkbregistry0 (>= 1.0.0), libxrandr2 (>= 2:1.2.99.3)
+Breaks: gnome-kiosk (<< 50~rc~), gnome-shell (<< 50~rc~), xwayland (<< 2:23.1.0)
+Filename: pool/main/libm/libmutter-18-0/libmutter-18-0_50.1-0ubuntu2.6+a13.4_arm64.deb
+Size: 1466552
+MD5sum: 243a21c0d589660fc39e1aa3631b3784
+SHA1: 9abdcebac49b6b4abc42a2976a388a39e66f6fe6
+SHA256: 2db61c3556665eb029b6c8bf036fd7a619a290169f6a4b0ab878aeb5bf42a878
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mutter.gnome.org/
+Description: window manager library from the Mutter window manager
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the window manager shared library, used by mutter
+ itself, and gnome-shell.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: libnautilus-extension4
+Source: nautilus
+Version: 1:50.2.2-0ubuntu0.2+a13.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 92
+Depends: libc6 (>= 2.17), libglib2.0-0t64 (>= 2.84.0)
+Filename: pool/main/libn/libnautilus-extension4/libnautilus-extension4_50.2.2-0ubuntu0.2+a13.3_arm64.deb
+Size: 22706
+MD5sum: 1908bfb03f54ca3ee3138c95f935c443
+SHA1: e5557d6142fd99bcfb444e20fa6cde13f6d54c35
+SHA256: 606faa7539c7cb9e1fdd0e5fdaa02dbc6772d4dd87bbb017773fcb01eada1481
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://wiki.gnome.org/action/show/Apps/Nautilus
+Description: libraries for nautilus components - runtime version
+ Nautilus is the official file manager and graphical shell for the
+ GNOME desktop.
+ .
+ This package contains a few runtime libraries needed by nautilus' extensions.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: libvte-2.91-0
+Source: vte2.91
+Version: 0.84.0-2+a13.2
+Architecture: arm64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 948
+Depends: libvte-2.91-common (= 0.84.0-2+a13.2), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.10.0), libfribidi0 (>= 1.0.0), libgcc-s1 (>= 4.5), libglib2.0-0t64 (>= 2.78.0), libgnutls30t64 (>= 3.7.2), libgtk-3-0t64 (>= 3.21.5), libicu78 (>= 78.1-1~), liblz4-1 (>= 0.0~r130), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.18.0), libpcre2-8-0 (>= 10.32), libsimdutf31 (>= 8.0.0), libstdc++6 (>= 14), libsystemd0 (>= 220)
+Filename: pool/main/libv/libvte-2.91-0/libvte-2.91-0_0.84.0-2+a13.2_arm64.deb
+Size: 358380
+MD5sum: 261809dff3661aa1ceacebca285e3d1d
+SHA1: 948ac9d75d2807c35725d4e9e175005ebfbd382b
+SHA256: 4e06f644e9c843dcb8346b4eecdbce8bd900c743018ca846294a8aeba636267d
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://wiki.gnome.org/Apps/Terminal/VTE
+Description: Terminal emulator widget for GTK 3 - runtime files
+ The VTE library provides a terminal emulator widget VteTerminal for
+ applications using the GTK toolkit. It also provides the VtePTY object
+ containing functions for starting a new process on a new
+ pseudo-terminal and for manipulating pseudo-terminals.
+ .
+ This package contains the runtime library, needed by programs using the
+ VTE widget with GTK 3.
+
+Package: libvte-2.91-common
+Source: vte2.91
+Version: 0.84.0-2+a13.2
+Architecture: arm64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 559
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libv/libvte-2.91-common/libvte-2.91-common_0.84.0-2+a13.2_arm64.deb
+Size: 63020
+MD5sum: 036623d7d7e8de9fca15e555b5f026f2
+SHA1: bf938a7eaea83d5c5cd94b65fb2df1976338dcac
+SHA256: 73cf118d05d7331898c91b4b1abeb92ec42aa1d07da0f463c5a1e5f9c67f6e65
+Section: libs
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://wiki.gnome.org/Apps/Terminal/VTE
+Description: Terminal emulator widget for GTK 3 - common files
+ The VTE library provides a terminal emulator widget VteTerminal for
+ applications using the GTK toolkit. It also provides the VtePTY object
+ containing functions for starting a new process on a new
+ pseudo-terminal and for manipulating pseudo-terminals.
+ .
+ This package contains internationalization files for the VTE library
+ and common files for the GTK 3 version.
+
+Package: libvte-2.91-gtk4-0
+Source: vte2.91
+Version: 0.84.0-2+a13.2
+Architecture: arm64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 946
+Depends: libvte-2.91-common (= 0.84.0-2+a13.2), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libfribidi0 (>= 1.0.0), libgcc-s1 (>= 4.5), libglib2.0-0t64 (>= 2.78.0), libgnutls30t64 (>= 3.7.2), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.14.1), libicu78 (>= 78.1-1~), liblz4-1 (>= 0.0~r130), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.18.0), libpcre2-8-0 (>= 10.32), libsimdutf31 (>= 8.0.0), libstdc++6 (>= 14), libsystemd0 (>= 220)
+Filename: pool/main/libv/libvte-2.91-gtk4-0/libvte-2.91-gtk4-0_0.84.0-2+a13.2_arm64.deb
+Size: 361460
+MD5sum: 22f57642210917e16d7b16392977165a
+SHA1: 741b05640eb422986376bc53bf44d06c6c07edb1
+SHA256: 62f9071cfe3eb3b537312631290f2eb15c02332d3dc107b0b636339ddc0f721a
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://wiki.gnome.org/Apps/Terminal/VTE
+Description: Terminal emulator widget for GTK 4 - runtime files
+ The VTE library provides a terminal emulator widget VteTerminal for
+ applications using the GTK toolkit. It also provides the VtePTY object
+ containing functions for starting a new process on a new
+ pseudo-terminal and for manipulating pseudo-terminals.
+ .
+ This package contains the runtime library, needed by programs using the
+ VTE widget with GTK 4.
+
+Package: nautilus
+Version: 1:50.2.2-0ubuntu0.2+a13.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 1809
+Depends: desktop-file-utils (>= 0.7), eject, gsettings-desktop-schemas (>= 3.8.0), gvfs (>= 1.3.2), gvfs-backends, libglib2.0-data, libnautilus-extension4 (= 1:50.2.2-0ubuntu0.2+a13.3), nautilus-data (= 1:50.2.2-0ubuntu0.2+a13.3), shared-mime-info (>= 0.50), localsearch, xdg-user-dirs-gtk, libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdbusmenu-glib4 (>= 0.4.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libgexiv2-2 (>= 0.14.2), libglib2.0-0t64 (>= 2.84.0), libglycin-2-0 (>= 2.0~beta), libglycin-gtk4-2-0 (>= 2.0~beta), libgnome-autoar-0-0 (>= 0.4.4), libgnome-desktop-4-2t64 (>= 43~), libgraphene-1.0-0 (>= 1.5.4), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-4-1 (>= 4.20.0), libicu78 (>= 78.1-1~), libpango-1.0-0 (>= 1.42), libportal-gtk4-1 (>= 0.7), libportal1 (>= 0.7), libselinux1 (>= 3.1~), libtinysparql-3.0-0 (>= 3.8.1), libunity9 (>= 3.4.6), libwayland-client0 (>= 1.20.0), libx11-6
+Recommends: libgdk-pixbuf2.0-bin, librsvg2-common, xdg-desktop-portal-gnome
+Suggests: gnome-sushi
+Breaks: eiciel (<< 0.9.13.1-1.1~), folder-color (<< 0.0.86-0ubuntu5~), nautilus-dropbox (<< 2019.02.14-1ubuntu2~), nautilus-extension-brasero (<< 3.12.3-2), nautilus-extension-burner (<< 3.0.10-1.2), nautilus-extension-gnome-console (<< 43), nautilus-extension-gnome-terminal (<< 3.56.0-1ubuntu2), nautilus-filename-repairer (<< 0.2.0-3.1~), nautilus-font-manager (<< 0.8.8-2), nautilus-gtkhash (<< 1.4+git20220617-2.1~), nautilus-ideviceinfo (<< 0.1.0-0ubuntu15~), nautilus-image-converter (<< 0.3.1~git20110416-2.1~), nautilus-share (<< 0.7.3-2ubuntu7~), nautilus-wipe (<< 0.3.1-2.1~), seahorse-nautilus (<< 3.11.92-4.1~), unity (<< 7.5.1+21.10.20210601.1-0ubuntu1)
+Replaces: nautilus-extension-gnome-terminal (<< 3.56.0-1ubuntu2)
+Filename: pool/main/n/nautilus/nautilus_50.2.2-0ubuntu0.2+a13.3_arm64.deb
+Size: 513170
+MD5sum: a4ed5b98f8d1ded765a901f627cf581e
+SHA1: 9d7fa989bf43528d628bfaa476f66b0549f2ee27
+SHA256: f3469d00eb3be791938775272c0736572c9dcf858987ee2a2785bc4f2e7deda2
+Section: gnome
+Priority: optional
+Homepage: https://wiki.gnome.org/action/show/Apps/Nautilus
+Description: file manager and graphical shell for GNOME
+ Nautilus is the official file manager for the GNOME desktop. It allows
+ one to browse directories, preview files and launch applications
+ associated with them. It is also responsible for handling the icons on
+ the GNOME desktop. It works on local and remote filesystems.
+ .
+ Several icon themes and components for viewing different kinds of files
+ are available in separate packages.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: nautilus-data
+Source: nautilus
+Version: 1:50.2.2-0ubuntu0.2+a13.3
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 12668
+Depends: dconf-gsettings-backend | gsettings-backend
+Filename: pool/main/n/nautilus-data/nautilus-data_50.2.2-0ubuntu0.2+a13.3_all.deb
+Size: 1916110
+MD5sum: 4ff10648562123689a48bd28ea8aa42b
+SHA1: b90177633fabc6ccaebb49ed2eb744868fbbf4d2
+SHA256: d3eb8d1523f32df7a1d4e488b66b90124101fd7df7c4b91a0a995b53e291bd1b
+Section: gnome
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://wiki.gnome.org/action/show/Apps/Nautilus
+Description: data files for nautilus
+ Nautilus is the official file manager and graphical shell for the
+ GNOME desktop.
+ .
+ This package contains pictures, localization files and other data
+ needed by nautilus.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: resources
+Version: 1.10.2-0ubuntu3.1+a13.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 8595
+Depends: libadwaita-1-0 (>= 1.8), libc6 (>= 2.39), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.66), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libsoup-3.0-0 (>= 3.0.3), dconf-gsettings-backend | gsettings-backend
+Filename: pool/main/r/resources/resources_1.10.2-0ubuntu3.1+a13.1_arm64.deb
+Size: 1972486
+MD5sum: 62c9d86395edb011a9eac96c9cb79df7
+SHA1: 46cd09861ec66869fbb8fc39f9bb47f888e289ae
+SHA256: 8b6ca74f63d3753dcccb10ec4c8aed988d1aa144a482156d57a670c69ceecd09
+Section: gnome
+Priority: optional
+Homepage: https://apps.gnome.org/Resources/
+Description: Keep an eye on system resources
+ Resources allows you to check the utilization of your system resources and
+ control your running processes and apps. It's designed to be user-friendly
+ and feel right at home on a modern desktop by using GNOME's libadwaita.
+ .
+ Resources supports monitoring the following components:
+  - CPU
+  - Memory
+  - GPU
+  - Network Interfaces
+  - Storage Devices
+  - Batteries
+
+Package: shotwell
+Version: 0.32.13-2ubuntu1.1+a13.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 7154
+Depends: libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexif12 (>= 0.6.21-1~), libgcr-base-3-1 (>= 3.8.0), libgcr-ui-3-1 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.39.2), libgee-0.8-2 (>= 0.10.1), libgexiv2-2 (>= 0.13.0), libglib2.0-0t64 (>= 2.80.0), libgphoto2-6t64 (>= 2.5.10), libgphoto2-port12t64 (>= 2.5.10), libgstreamer-plugins-base1.0-0 (>= 1.20.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0t64 (>= 3.21.6), libgudev-1.0-0 (>= 146), libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libportal-gtk3-1 (>= 0.5), libportal1 (>= 0.7), libraw23t64 (>= 0.21.5b), libsecret-1-0 (>= 0.19.1), libsoup-3.0-0 (>= 3.0.3), libsqlite3-0 (>= 3.5.9), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libxml2-16 (>= 2.14.1), shotwell-common (= 0.32.13-2ubuntu1.1+a13.6), dconf-cli, default-dbus-session-bus | dbus-session-bus, heif-gdk-pixbuf, heif-thumbnailer, libjxl-gdk-pixbuf, librsvg2-common, webp-pixbuf-loader, xdg-desktop-portal-gnome | xdg-desktop-portal-backend
+Suggests: libavif-gdk-pixbuf
+Replaces: shotwell-common (<< 0.26.2-1)
+Filename: pool/main/s/shotwell/shotwell_0.32.13-2ubuntu1.1+a13.6_arm64.deb
+Size: 1882432
+MD5sum: 41abf3440cf90a26fcc84220f11bb45e
+SHA1: 4952a604d7e3e6f7071b42c223aa293950bc4446
+SHA256: d611e9468ad17bb925b91cb6a77ef78478b65ac1d3d005cc3cdb306cadc8aa37
+Section: gnome
+Priority: optional
+Homepage: https://wiki.gnome.org/Apps/Shotwell
+Description: digital photo organizer
+ Shotwell is a digital photo organizer designed for the GNOME desktop
+ environment. It allows you to import photos, pictures, images and videos
+ from disk or camera. Shotwell can organize them in collections and in other
+ various ways. The viewer shows them in full-window or fullscreen mode and
+ presents them as galleries or slideshows. The integrated editor can rotate,
+ flip, crop and tag the photos, adjust the colors und remove red eyes. Export
+ is possible to facebook, Flickr or Youtube to share with others. It is able
+ to manage a lot of image formats such as JPEG, PNG, BMP, TIFF and Raw CR2.
+Original-Maintainer: Jörg Frings-Fürst <debian@jff.email>
+
+Package: shotwell-common
+Source: shotwell
+Version: 0.32.13-2ubuntu1.1+a13.6
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 8819
+Depends: dconf-gsettings-backend | gsettings-backend
+Recommends: shotwell
+Breaks: shotwell (<< 0.26.2-1)
+Filename: pool/main/s/shotwell-common/shotwell-common_0.32.13-2ubuntu1.1+a13.6_all.deb
+Size: 1437482
+MD5sum: b6a9bbb5e53d1421a79d023e12be2d01
+SHA1: 07f837ef17585afa0290b133c05524e13cf93e16
+SHA256: 0bb66e7165b4eed35156466ccacfaeb9a4a398d9e4b349ab2e80306f4b4f6e2c
+Section: gnome
+Priority: optional
+Homepage: https://wiki.gnome.org/Apps/Shotwell
+Description: digital photo organizer - common files
+ Shotwell is a digital photo organizer designed for the GNOME desktop
+ environment. It allows you to import photos, pictures, images and videos
+ from disk or camera. Shotwell can organize them in collections and in other
+ various ways. The viewer shows them in full-window or fullscreen mode and
+ presents them as galleries or slideshows. The integrated editor can rotate,
+ flip, crop and tag the photos, adjust the colors und remove red eyes. Export
+ is possible to facebook, Flickr or Youtube to share with others. It is able
+ to manage a lot of image formats such as JPEG, PNG, BMP, TIFF and Raw CR2.
+ .
+ This package provides image files and documentation for Shotwell.
+Original-Maintainer: Jörg Frings-Fürst <debian@jff.email>
+
